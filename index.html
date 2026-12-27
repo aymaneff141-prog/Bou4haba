@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#260711" />
+  <title>Bou4haba ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="book">
+    <header class="top"><span class="brand">Bou4haba</span><span class="counter" id="counter">1 / 5</span></header>
+
+    <section class="page active" data-page="0">
+      <p class="eyebrow">رسالة صغيرة، بمعنى كبير</p>
+      <h1>إلى شخص<br><em>مميّز</em></h1>
+      <p class="intro">بعض الكلمات لا تحتاج مناسبة… يكفي أنها صادقة.</p>
+      <button class="envelope" id="openEnvelope" aria-label="افتح الرسالة">
+        <span class="flap"></span><span class="seal">♥</span><span class="env-label">اضغط لفتح الرسالة</span>
+      </button>
+    </section>
+
+    <section class="page" data-page="1">
+      <p class="eyebrow">01 — كلمات</p>
+      <h2>هناك أشخاص…</h2>
+      <p class="letter">هناك أشخاص يمرّون في حياتنا بهدوء، ثم يتركون فيها أثراً لا يشبه أحداً. وجودهم يجعل التفاصيل العادية أجمل، والذكريات أبقى.</p>
+      <p class="signature">— من Bou4haba</p>
+    </section>
+
+    <section class="page" data-page="2">
+      <p class="eyebrow">02 — ذكريات</p>
+      <h2>لحظات تستحق البقاء</h2>
+      <div class="photo-grid">
+        <label class="photo"><img id="photo1" src="assets/photo1.svg" alt="صورتك الأولى"><span>لحظة 01</span></label>
+        <label class="photo"><img id="photo2" src="assets/photo2.svg" alt="صورتك الثانية"><span>لحظة 02</span></label>
+        <label class="photo"><img id="photo3" src="assets/photo3.svg" alt="صورتك الثالثة"><span>لحظة 03</span></label>
+        <label class="photo"><img id="photo4" src="assets/photo4.svg" alt="صورتك الرابعة"><span>لحظة 04</span></label>
+      </div>
+      <p class="hint">بدّل الصور داخل مجلد assets بصورك، واحتفظ بنفس الأسماء.</p>
+    </section>
+
+    <section class="page" data-page="3">
+      <p class="eyebrow">03 — اعتراف</p>
+      <h2>لأنك مختلف</h2>
+      <blockquote>ليس الجمال في كثرة الكلام، بل في شخص يجعل أبسط اللحظات ذكرى جميلة.</blockquote>
+      <div class="ornament">✦　♥　✦</div>
+    </section>
+
+    <section class="page" data-page="4">
+      <p class="eyebrow">04 — النهاية؟</p>
+      <h2>ليست نهاية الحكاية</h2>
+      <p class="letter">هذه مجرد صفحة صغيرة من حكاية أكبر… اكتب هنا كلماتك الخاصة، واترك الباقي للذكريات.</p>
+      <p class="signature">Bou4haba <span>♥</span></p>
+      <button class="restart" id="restart">ابدأ من جديد</button>
+    </section>
+
+    <nav class="controls">
+      <button id="prev" class="nav-btn" disabled>السابق</button>
+      <button id="next" class="nav-btn primary">التالي <span>←</span></button>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
